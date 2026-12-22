@@ -73,7 +73,7 @@ def simulate_chat(windows, duration=20):
         window = random.choice(windows)
         message = random.choice(messages)
         send_tmux_command(window, message)
-        //time.sleep(random.uniform(0.03, 0.08))  # Random fast pace
+        # time.sleep(random.uniform(0.03, 0.08))  # Random fast pace
 
 def close_irssi(windows):
     """
